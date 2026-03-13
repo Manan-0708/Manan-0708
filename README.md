@@ -1,167 +1,120 @@
-<div align="center">
-
-<!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Manan%20Shukla&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20Student%20%7C%20C%2B%2B%20%26%20DSA%20%7C%20Unity%20Dev&descAlignY=58&descSize=18&descColor=a78bfa" />
-
-<!-- Typing animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=600&lines=💻+C%2B%2B+%26+DSA+Enthusiast;🎮+Unity+Game+Developer;🚀+Building+Real-World+Projects;🧠+Competitive+Programmer+in+Progress;⚡+Clean+Code+%7C+Smart+Solutions" alt="Typing SVG" />
-</a>
+a<div align="center">
 
 <br/>
 
-<!-- Profile views + social badges -->
-<img src="https://komarev.com/ghpvc/?username=Manan-0708&label=Profile+Views&color=7c3aed&style=for-the-badge" alt="Profile views" />
-&nbsp;
-<a href="https://www.linkedin.com/in/manan-shukla-18b234299/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://x.com/Manan_Shukla123">
-  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://www.instagram.com/Manan_0708">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+<h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=42&duration=2500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=600&height=70&lines=Manan+Shukla" alt="Manan Shukla" />
+</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=2800&pause=900&color=9D8DF1&center=true&vCenter=true&width=600&lines=Computer+Science+Student+%7C+India+%F0%9F%87%AE%F0%9F%87%B3;C%2B%2B+%26+DSA+Enthusiast;Unity+Game+Developer;Building+Real-World+Projects" alt="subtitle" />
+
+<br/>
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manan-shukla-18b234299/)
+[![X](https://img.shields.io/badge/X-%23000000.svg?style=flat-square&logo=x&logoColor=white)](https://x.com/Manan_Shukla123)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/Manan_0708)
+[![Profile Views](https://komarev.com/ghpvc/?username=Manan-0708&style=flat-square&color=9D8DF1&label=profile+views)](https://github.com/Manan-0708)
 
 </div>
 
 ---
 
-<!-- About Me Section -->
-<img align="right" alt="Coding GIF" width="380" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+## `> whoami`
 
-## 🧑‍💻 About Me
+I'm a Computer Science student who genuinely enjoys the craft of writing clean, efficient code. My primary focus is **C++ and Data Structures & Algorithms** — not just for competitive programming, but because understanding how things work under the hood makes you a better engineer.
 
-```cpp
-class MananShukla {
-public:
-    string name     = "Manan Shukla";
-    string role     = "CS Student & Developer";
-    string location = "India 🇮🇳";
+On the creative side, I build games in **Unity**, where I get to think about gameplay systems, physics, and how players interact with virtual worlds. I believe the best software — whether it's a game or a backend system — comes from thinking deeply about the problem before writing a single line of code.
 
-    vector<string> passions = {
-        "C++ & Data Structures",
-        "Competitive Programming",
-        "Unity Game Development",
-        "Building Real-World Projects"
-    };
-
-    string currentFocus() {
-        return "Mastering DSA + Clean Code";
-    }
-
-    string motto() {
-        return "Code it. Ship it. Improve it.";
-    }
-};
-```
-
-<br clear="right"/>
+Currently strengthening my foundations in **DSA and system design**, while working on projects that solve real problems.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Skills & Tools
 
 <div align="center">
 
-### 💬 Languages
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+### Languages
+
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-### 🎮 Game Dev & Frameworks
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
+### Frameworks & Engines
+
+![Unity](https://img.shields.io/badge/Unity-FFFFFF?style=for-the-badge&logo=unity&logoColor=black)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-### 🧰 Tools & Platforms
+### Tools
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Manan-0708&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true&bg_color=0d0d1a&title_color=a78bfa&icon_color=7c3aed&text_color=e2e8f0" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Manan-0708&theme=midnight-purple&hide_border=true&background=0d0d1a&stroke=a78bfa&ring=7c3aed&fire=f59e0b&currStreakLabel=a78bfa&dates=e2e8f0" />
+<a href="https://github.com/Manan-0708">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Manan-0708&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=9D8DF1&icon_color=9D8DF1&text_color=c9d1d9&border_radius=12"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manan-0708&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=9D8DF1&text_color=c9d1d9&border_radius=12&langs_count=6"/>
+</a>
 
 <br/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manan-0708&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0d0d1a&title_color=a78bfa&text_color=e2e8f0&langs_count=6" />
+<a href="https://github.com/Manan-0708">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Manan-0708&theme=tokyonight&hide_border=true&background=0d1117&stroke=9D8DF1&ring=9D8DF1&fire=F2A623&currStreakLabel=9D8DF1&dates=8b949e&border_radius=12"/>
+</a>
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## Featured Projects
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Manan-0708&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6" />
+[![Space Invaders](https://github-readme-stats.vercel.app/api/pin/?username=Manan-0708&repo=Space-Invaders-Java-Project-&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=9D8DF1&text_color=c9d1d9&icon_color=9D8DF1&border_radius=12)](https://github.com/Manan-0708/Space-Invaders-Java-Project-)
+[![Flask App](https://github-readme-stats.vercel.app/api/pin/?username=Manan-0708&repo=Flask_App&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=9D8DF1&text_color=c9d1d9&icon_color=9D8DF1&border_radius=12)](https://github.com/Manan-0708/Flask_App)
+
+[![Project GIG](https://github-readme-stats.vercel.app/api/pin/?username=Manan-0708&repo=Project-GIG&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=9D8DF1&text_color=c9d1d9&icon_color=9D8DF1&border_radius=12)](https://github.com/Manan-0708/Project-GIG)
+[![SPY-C](https://github-readme-stats.vercel.app/api/pin/?username=Manan-0708&repo=SPY-C&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=9D8DF1&text_color=c9d1d9&icon_color=9D8DF1&border_radius=12)](https://github.com/Manan-0708/SPY-C)
 
 </div>
 
 ---
 
-## 🚀 What I'm Up To
+## Contribution Activity
 
 <div align="center">
 
-| 🔭 Currently | 🌱 Learning | 🎯 Goal |
-|:---:|:---:|:---:|
-| Building meaningful projects | Advanced DSA & algorithms | Software Dev role at top company |
-| Practicing competitive programming | Clean code principles | Contribute to open source |
-| Exploring Unity physics systems | System design fundamentals | Build impactful applications |
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Manan-0708&theme=tokyo-night&bg_color=0d1117&color=9D8DF1&line=9D8DF1&point=F2A623&area=true&area_color=9D8DF1&hide_border=true&radius=8)](https://github.com/Manan-0708)
 
 </div>
 
 ---
 
-## 🎮 Featured Projects
+## Trophies
 
 <div align="center">
 
-[![Space Invaders](https://github-readme-stats.vercel.app/api/pin/?username=Manan-0708&repo=Space-Invaders-Java-Project-&theme=midnight-purple&hide_border=true&bg_color=0d0d1a&title_color=a78bfa&text_color=e2e8f0&icon_color=7c3aed)](https://github.com/Manan-0708/Space-Invaders-Java-Project-)
-[![Flask App](https://github-readme-stats.vercel.app/api/pin/?username=Manan-0708&repo=Flask_App&theme=midnight-purple&hide_border=true&bg_color=0d0d1a&title_color=a78bfa&text_color=e2e8f0&icon_color=7c3aed)](https://github.com/Manan-0708/Flask_App)
+[![Trophies](https://github-profile-trophy.vercel.app/?username=Manan-0708&theme=onestar&no-frame=true&no-bg=true&column=6&margin-w=6)](https://github.com/Manan-0708)
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
-
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Manan-0708&bg_color=0d0d1a&color=a78bfa&line=7c3aed&point=f59e0b&area=true&area_color=7c3aed&hide_border=true&radius=8" />
-
-</div>
-
----
-
-## 💡 Dev Quote of the Day
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true" />
-
-</div>
-
----
-
-<!-- Footer Wave -->
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=twinkling" />
-
-<sub>⭐ Star some repos if you find them interesting! Let's connect and build something amazing together.</sub>
+*Open to collaboration, interesting problems, and good conversations about code.*
+<br/>
+**[LinkedIn](https://www.linkedin.com/in/manan-shukla-18b234299/) · [X / Twitter](https://x.com/Manan_Shukla123)**
 
 </div>

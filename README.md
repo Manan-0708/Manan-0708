@@ -72,12 +72,6 @@ Currently building **agentic AI systems** (tool-calling LLM agents, RAG pipeline
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Manan-0708&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=9D8DF1&text_color=c9d1d9&border_radius=12&langs_count=6"/>
 </a>
 
-<br/>
-
-<a href="https://github.com/Manan-0708">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Manan-0708&theme=tokyonight&hide_border=true&background=0d1117&stroke=9D8DF1&ring=9D8DF1&fire=F2A623&currStreakLabel=9D8DF1&dates=8b949e&border_radius=12"/>
-</a>
-
 </div>
 
 ---
@@ -114,26 +108,6 @@ Currently building **agentic AI systems** (tool-calling LLM agents, RAG pipeline
 </div>
 
 </details>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Manan-0708&theme=tokyo-night&bg_color=0d1117&color=9D8DF1&line=9D8DF1&point=F2A623&area=true&area_color=9D8DF1&hide_border=true&radius=8)](https://github.com/Manan-0708)
-
-</div>
-
----
-
-## Trophies
-
-<div align="center">
-
-[![Trophies](https://github-profile-trophy.vercel.app/?username=Manan-0708&theme=onestar&no-frame=true&no-bg=true&column=6&margin-w=6)](https://github.com/Manan-0708)
-
-</div>
 
 ---
 
